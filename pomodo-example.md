@@ -1,5 +1,3 @@
-# pomodo 예제 실습을 통한 vue 공부
-
 ![ScreenShot](https://github.com/rmcodestar/study-vue-js/blob/master/img/pomodoro.png)
 
 
