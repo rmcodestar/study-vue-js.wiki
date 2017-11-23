@@ -52,7 +52,7 @@
       template : "#childTemplate"
       , props : ["count"]
       , components : {
-        grand-child : grandChild
+        "grand-child" : grandChild
       }
       , data : function () {
          return {
