@@ -51,7 +51,7 @@
       template : "#childTemplate"
       , props : ["count"]
       , components : {
-        "grand-child" : grandChild
+        grand-child : grandChild
       }
       , data : function () {
          return {
@@ -69,7 +69,7 @@
     var root = new Vue({
       el : "#root"
       , components : {
-        "child" : child
+        child : child
       }
       , data : function (){
         return {
