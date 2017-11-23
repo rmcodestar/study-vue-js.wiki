@@ -6,7 +6,7 @@
   <script src="https://code.jquery.com/jquery-3.1.0.js"></script>
   <script src="https://unpkg.com/vue"></script>
   <meta name="viewport" content="width=device-width">
-  <title>JS Bin</title>
+  <title>vue study</title>
 </head>
 <body>
   <div id="root">
