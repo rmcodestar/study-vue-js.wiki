@@ -11,7 +11,7 @@
 <body>
   <div id="root">
     <div>
-          <strong>{{name}}</strong>'s count : {{count}} <button type="button" @click="increase"> count + </button>
+       <strong>{{name}}</strong>'s count : {{count}} <button type="button" @click="increase"> increase </button>
     </div>
     <child :count="count"></child>
   </div>
@@ -19,7 +19,7 @@
   <script id="childTemplate" type="text/temlate">
   <div>
     <div>
-      <strong>{{name}}</strong>'s count : {{count}} <button type="button" @click="increase"> count + </button>
+      <strong>{{name}}</strong>'s count : {{count}} <button type="button" @click="increase"> increase </button>
     </div>
     <grand-child :count="count"></grand-child>
    </div>
@@ -27,7 +27,7 @@
 
    <script id="grandChildTemplate" type="text/temlate">
   <div>
-    <strong>{{name}}</strong>'s count : {{count}} <button type="button" @click="increase"> count + </button>
+    <strong>{{name}}</strong>'s count : {{count}} <button type="button" @click="increase"> increase </button>
   </div>
   </script>
 
@@ -52,7 +52,7 @@
       template : "#childTemplate"
       , props : ["count"]
       , components : {
-        "grand-child" : grandChild
+        grand-child : grandChild
       }
       , data : function () {
          return {
@@ -70,7 +70,7 @@
     var root = new Vue({
       el : "#root"
       , components : {
-        "child" : child
+        child : child
       }
       , data : function (){
         return {
